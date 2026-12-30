@@ -1,79 +1,99 @@
-# Iraqi Arabic Agent Skill / مهارة اللهجة العراقية
+# Iraqi Arabic Agent Skill | مهارة اللهجة العراقية
 
-A portable [Agent Skills](https://agentskills.io) skill for writing, translating, editing, and reviewing Iraqi Arabic while respecting register and regional variation. It uses the standard directory format: `.agents/skills/iraqi-arabic/SKILL.md`.
+**Copyright © 2026 arixInc.**
 
-This repository contains the skill instructions and a short provenance note only. It does **not** include the corpus rows or training files.
+## English
 
-## Install
+A portable agent skill for writing, translating, editing, and reviewing Iraqi Arabic. It aims for natural phrasing, appropriate formality, and respect for regional variation.
 
-Download this repository as a ZIP from GitHub, or clone it, then copy `.agents/skills/iraqi-arabic/` into a skill directory supported by your agent.
+The skill lives at `.agents/skills/iraqi-arabic/`. The repository does **not** include corpus records or training files.
 
-### Claude Code (if “Cloud Code” meant Claude Code)
+### Install
+
+Download the repository ZIP from GitHub, or clone it, then copy the complete `iraqi-arabic` folder to the location used by your agent.
+
+**Claude Code** (global):
 
 ```sh
 mkdir -p ~/.claude/skills
 cp -R .agents/skills/iraqi-arabic ~/.claude/skills/
 ```
 
-Use `/iraqi-arabic` in Claude Code.
+Invoke with `/iraqi-arabic`.
 
-### Codex
+**Codex** (global):
 
 ```sh
 mkdir -p ~/.agents/skills
 cp -R .agents/skills/iraqi-arabic ~/.agents/skills/
 ```
 
-Codex discovers user skills under `~/.agents/skills/`. You can also put the folder under `.agents/skills/` in a repository. Mention `$iraqi-arabic` or choose it through `/skills`.
+Invoke with `$iraqi-arabic` or select it through `/skills`.
 
-### OpenCode
-
-For a global installation, either use the shared Agent Skills location or OpenCode's native location:
+**OpenCode** (global):
 
 ```sh
 mkdir -p ~/.config/opencode/skills
 cp -R .agents/skills/iraqi-arabic ~/.config/opencode/skills/
 ```
 
-For a project install, keep it under `.agents/skills/` (supported compatibility path) or `.opencode/skills/`. Invoke it by referring to `@iraqi-arabic`.
+For project-level use, place it under `.agents/skills/` or `.opencode/skills/`. Invoke it by referring to `@iraqi-arabic`.
 
-### Google Antigravity
-
-The repository's `.agents/skills/` path is the shareable workspace location. To install it personally in Antigravity:
+**Google Antigravity** (personal):
 
 ```sh
 mkdir -p ~/.gemini/config/skills
 cp -R .agents/skills/iraqi-arabic ~/.gemini/config/skills/
 ```
 
-Invoke it with `/iraqi-arabic`. The personal cross-tool path `~/.agents/skills/` is also supported.
+For a workspace, keep it under `.agents/skills/`. Invoke with `/iraqi-arabic`.
 
-### Other Agent Skills-compatible agents
-
-Use the agent's documented skills directory and copy the complete `iraqi-arabic/` folder, preserving `SKILL.md` and `references/`. Paths and manual invocation syntax vary by product/version; consult that agent's current documentation.
-
-## What it does
-
-The skill defaults to Arabic script, avoids literal translations and exaggerated slang, follows the user's spelling preferences, and treats Iraqi varieties as regionally diverse. It does not contain scripts, dependencies, or corpus examples.
-
-## Data and licensing
-
-The `LICENSE` applies to the original skill instructions and documentation in this repository. It does not license upstream datasets or AI-generated corpus rows. See [`CORPUS_STATUS.md`](CORPUS_STATUS.md) for provenance and why the existing dataset is excluded.
-
-## Official compatibility references
-
-- [Agent Skills specification](https://agentskills.io/specification)
-- [Claude Code skills](https://code.claude.com/docs/en/skills)
-- [Codex skills](https://developers.openai.com/codex/skills)
-- [OpenCode skills](https://opencode.ai/docs/skills/)
-- [Antigravity agent skills](https://antigravity.google/docs/skills/)
-
----
+Other agents that support the `SKILL.md` directory format can use the same folder; copy it to their documented skills directory.
 
 ## بالعراقي
 
-هاي مهارة قابلة للنقل لكتابة وترجمة وتحرير ومراجعة اللهجة العراقية، مع مراعاة اختلاف المناطق ومستوى الرسمية. ملف المهارة موجود بمسار `.agents/skills/iraqi-arabic/SKILL.md` القياسي، والمستودع **ما يتضمن صفوف corpus ولا ملفات التدريب**.
+هاي مهارة قابلة للنقل لكتابة وترجمة وتحرير ومراجعة اللهجة العراقية، وتركّز على التعبير الطبيعي ومستوى الرسمية المناسب ومراعاة اختلاف اللهجات حسب المنطقة.
 
-للتثبيت، نزّل المستودع ZIP أو استنسخه، وبعدها انسخ مجلد `.agents/skills/iraqi-arabic/` إلى مجلد المهارات المناسب للوكيل. تعليمات Claude Code وCodex وOpenCode وAntigravity أعلاه؛ مسارات الاستدعاء أو التثبيت ممكن تتغير حسب إصدار الأداة.
+مكان المهارة هو `.agents/skills/iraqi-arabic/`. المستودع **ما بيه نصوص corpus ولا ملفات تدريب**.
 
-ترخيص `LICENSE` يخص تعليمات المهارة والوثائق المكتوبة لهذا المستودع فقط، وما يمنح ترخيصاً لبيانات المصدر أو النصوص المولدة بالذكاء الاصطناعي. راجع [`CORPUS_STATUS.md`](CORPUS_STATUS.md) للتفاصيل.
+### التثبيت
+
+نزّل المستودع ZIP من GitHub أو استنسخه، وبعدها انسخ مجلد `iraqi-arabic` كامل لمكان المهارات الخاص بالوكيل.
+
+**Claude Code** (للمستخدم كله):
+
+```sh
+mkdir -p ~/.claude/skills
+cp -R .agents/skills/iraqi-arabic ~/.claude/skills/
+```
+
+استدعها بـ `/iraqi-arabic`.
+
+**Codex** (للمستخدم كله):
+
+```sh
+mkdir -p ~/.agents/skills
+cp -R .agents/skills/iraqi-arabic ~/.agents/skills/
+```
+
+استدعها بـ `$iraqi-arabic` أو اختَرها من `/skills`.
+
+**OpenCode** (للمستخدم كله):
+
+```sh
+mkdir -p ~/.config/opencode/skills
+cp -R .agents/skills/iraqi-arabic ~/.config/opencode/skills/
+```
+
+للتثبيت داخل مشروع، حطها ضمن `.agents/skills/` أو `.opencode/skills/`. تگدر تستدعيها بذكر `@iraqi-arabic`.
+
+**Google Antigravity** (تثبيت شخصي):
+
+```sh
+mkdir -p ~/.gemini/config/skills
+cp -R .agents/skills/iraqi-arabic ~/.gemini/config/skills/
+```
+
+أما داخل مساحة عمل، خليها ضمن `.agents/skills/`. استدعها بـ `/iraqi-arabic`.
+
+أي وكيل يدعم مجلدات `SKILL.md` يگدر يستخدم نفس المجلد؛ انسخه إلى مسار المهارات الموثق عنده.
