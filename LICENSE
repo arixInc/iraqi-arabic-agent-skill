@@ -20,8 +20,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Scope: This MIT license applies to original code, the skill instructions, and
-project documentation outside the corpus data directory. It does not apply to any
-records under corpus/Iraqi-Arabic-Corpus/ or to the original corpus ZIP. Those
-materials retain their own source-specific terms and notices. AI-generated
+Scope: This MIT license applies to original code, skill instructions, and project
+documentation only. It does not apply to corpus records under
+corpus/Iraqi-Arabic-Corpus/, copies under .agents/skills/iraqi-arabic/references/corpus/
+or references/corpus/ inside the standalone skill package, or the original corpus
+ZIP. Those materials retain their source-specific terms and notices. AI-generated
 corpus records are not assigned an open license by this file.

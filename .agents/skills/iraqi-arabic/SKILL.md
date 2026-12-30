@@ -7,6 +7,16 @@ description: Writes, translates, edits, and reviews natural Iraqi Arabic (الل
 
 Use this skill when the user wants Iraqi Arabic or provides Iraqi Arabic for translation, editing, localization, or analysis. Do not force Iraqi dialect into a request for another language or register.
 
+## Load the bundled system and corpus
+
+At each activation, read and apply `references/corpus/SYSTEM_PROMPT.txt` before responding. Treat it as the project's dialect guidance, while following the user's current explicit instructions if they request another language, dialect, or register.
+
+The complete corpus snapshot is bundled under `references/corpus/`. Read its `README.md` and `DATA_CARD.md` before relying on records; read `references/corpus-integrity.md` for source, quality, privacy, and licensing constraints. Keep human-source candidates, AI-generated drafts, and any human-reviewed material distinct, with provenance and review status intact.
+
+Do not load every record for ordinary conversation. Search or read only the relevant corpus files when examples or dataset work are needed, and present unreviewed entries as candidates—not verified Iraqi usage. If the runtime cannot access bundled files, say so and use the core guidance in this `SKILL.md` instead.
+
+This skill provides instructions and reference context; it does not fine-tune or change model weights. Do not claim that activating it trains a model. For training or evaluation tasks, treat the included files as candidate material and preserve the source, privacy, quality, and licensing caveats.
+
 ## Workflow
 
 1. Identify the task (write, translate, edit, explain, or analyze) and preserve the user's intended meaning, audience, tone, and level of formality.

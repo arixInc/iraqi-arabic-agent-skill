@@ -9,12 +9,14 @@ This repository contains a portable agent skill for writing, translating, editin
 ### Contents
 
 - Skill: `.agents/skills/iraqi-arabic/`
-- Skill download: `iraqi-arabic.skill`
+- Portable skill download: `iraqi-arabic.skill` (includes the prepared corpus snapshot under `references/corpus/`)
 - Corpus files and instructions: `corpus/Iraqi-Arabic-Corpus/`
 - Iraqi Arabic prompt instructions: `corpus/Iraqi-Arabic-Corpus/SYSTEM_PROMPT.txt`
 - Original corpus archive: `corpus/Iraqi-Arabic-Corpus.zip`
 
 The corpus is mixed-source and unfinished: it contains 988 unreviewed human-source candidates, 2,161 observed token forms, and 221 AI-generated draft records. No records have been reviewed by Iraqi native speakers. Treat all entries as candidates, not verified dialect examples or a benchmark.
+
+When activated, the skill reads its bundled `SYSTEM_PROMPT.txt` and consults relevant corpus files as references. This supplies context to the agent; it does not train or fine-tune model weights.
 
 ### Install the skill
 
@@ -56,6 +58,8 @@ cp -R .agents/skills/iraqi-arabic ~/.gemini/config/skills/
 
 For a workspace, keep it under `.agents/skills/`. Invoke with `/iraqi-arabic`.
 
+The standalone `iraqi-arabic.skill` archive and the skill folder above include the prepared corpus snapshot, so installing the skill folder brings those reference files with it.
+
 The included corpus has its own data card and attribution notes. The repository's MIT license applies to the skill and original project documentation only, not corpus records; do not assume the AI-generated records are openly licensed.
 
 ## بالعراقي
@@ -65,12 +69,14 @@ The included corpus has its own data card and attribution notes. The repository'
 ### المحتويات
 
 - المهارة: `.agents/skills/iraqi-arabic/`
-- تحميل المهارة: `iraqi-arabic.skill`
+- تحميل المهارة المحمولة: `iraqi-arabic.skill` (وتضم نسخة corpus المجهزة ضمن `references/corpus/`)
 - ملفات الـ corpus والتعليمات: `corpus/Iraqi-Arabic-Corpus/`
 - تعليمات اللهجة العراقية: `corpus/Iraqi-Arabic-Corpus/SYSTEM_PROMPT.txt`
 - أرشيف الـ corpus الأصلي: `corpus/Iraqi-Arabic-Corpus.zip`
 
 الـ corpus بعده غير مكتمل ومختلط المصادر: بيه 988 نص مرشح غير مدقق من مصدر بشري، و2,161 صيغة مفردة مرصودة، و221 سجل مسودة مولّد بالذكاء الاصطناعي. ماكو أي سجل مراجع من متحدث عراقي. اعتبرها كلها مواد مرشحة، مو أمثلة لهجية مؤكدة ولا benchmark مدقق.
+
+من تتفعل المهارة، تقرأ `SYSTEM_PROMPT.txt` المرفق وتستعين بملفات الـcorpus ذات العلاقة كمراجع. هذا يزوّد الوكيل بسياق، مو تدريب أو fine-tuning لأوزان النموذج.
 
 ### تثبيت المهارة
 
@@ -111,5 +117,7 @@ cp -R .agents/skills/iraqi-arabic ~/.gemini/config/skills/
 ```
 
 أما داخل مساحة عمل، خليها ضمن `.agents/skills/` واستدعها بـ `/iraqi-arabic`.
+
+ملف `iraqi-arabic.skill` المستقل ومجلد المهارة يتضمنان نسخة corpus المجهزة؛ يعني من تثبّت مجلد المهارة تجي وياه ملفات المراجع.
 
 ملفات الـ corpus بيها بطاقة بيانات وملاحظات إسناد خاصة بيها. ترخيص MIT بالمستودع يخص المهارة والوثائق الأصلية فقط، وما يشمل سجلات corpus؛ ولا تعتبر سجلات الذكاء الاصطناعي مرخصة مفتوحاً.

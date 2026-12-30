@@ -1,6 +1,6 @@
 # Corpus status and release boundary
 
-The repository now includes the mixed-source corpus files under `corpus/Iraqi-Arabic-Corpus/` and the original archive at `corpus/Iraqi-Arabic-Corpus.zip`. The standalone `iraqi-arabic.skill` package remains instructions-only and does not contain corpus rows. The corpus itself is an intermediate project, not a native-speaker-verified dataset.
+The repository includes the mixed-source corpus files under `corpus/Iraqi-Arabic-Corpus/` and the original archive at `corpus/Iraqi-Arabic-Corpus.zip`. The portable `iraqi-arabic.skill` package now bundles a prepared corpus snapshot under `references/corpus/`, and reads the bundled `SYSTEM_PROMPT.txt` when activated. This provides reference context; it does not fine-tune model weights. The corpus itself is an intermediate project, not a native-speaker-verified dataset.
 
 ## Snapshot
 

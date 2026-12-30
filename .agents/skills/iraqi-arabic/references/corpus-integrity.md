@@ -15,6 +15,6 @@ The AI drafts were generated with `gpt-6-luna`, are marked `origin: ai_generated
 - Treat human-source rows as review candidates, not as verified examples or representative coverage of Iraq.
 - Treat AI-generated entries as unverified suggestions. Check grammar, naturalness, meaning, answer keys, regional attribution, and rights before reuse.
 - Preserve provenance and review status on every record. Never merge sources without retaining origin metadata.
-- Before publishing records, perform privacy and licensing review and retain required attribution. Do not publish the unsanitized upstream CSV.
+- Before any further external redistribution, perform privacy and licensing review and retain required attribution. The bundled release is a prepared snapshot, not a record-level privacy or rights clearance; do not add the unsanitized upstream CSV or unredacted phone-like sequences.
 - Do not claim that the project is native-speaker validated, comprehensive, or suitable as a verified evaluation set.
-- The portable `iraqi-arabic` skill intentionally contains no corpus rows. The repository's `CORPUS_STATUS.md` summarizes these facts; this skill reference is operational guidance, not a license to redistribute source data.
+- The portable `iraqi-arabic` skill includes a copy of the prepared corpus under `references/corpus/`. This bundled snapshot does not grant new rights, verify records, or replace the repository's `CORPUS_STATUS.md`; synchronize it with the repository source when preparing future releases.

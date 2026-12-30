@@ -1,0 +1,67 @@
+{
+  "project": "Iraqi Arabic Language Corpus",
+  "release_type": "mixed_human_source_and_ai_drafts",
+  "created_utc": "2026-12-30",
+  "synthetic_data_included": true,
+  "sources": [
+    {
+      "id": "organic_iraqi_sample",
+      "url": "https://huggingface.co/datasets/ebubekr53/organic-iraqi-arabic-dialect-dataset",
+      "publisher": "Ebubekir Siddik Kul",
+      "declared_license": "CC BY 4.0",
+      "published_rows": 1000,
+      "included_records": 988,
+      "type": "human-authored source texts; dataset-card claim; not independently audited"
+    },
+    {
+      "id": "manus_llm_generation",
+      "model": "gpt-6-luna",
+      "license_status": "not separately assessed; check service terms before redistribution",
+      "human_reviewed": false
+    }
+  ],
+  "counts": {
+    "human_source_sentence_candidates": 988,
+    "human_source_observed_token_forms": 2161,
+    "ai_generated_vocabulary_drafts": 35,
+    "ai_generated_sentences": 63,
+    "ai_generated_conversations": 12,
+    "ai_generated_translation_pairs": 51,
+    "ai_generated_preference_pairs": 40,
+    "ai_generated_tests": 20,
+    "sft_train": 102,
+    "sft_validation": 12,
+    "sft_test": 12,
+    "human_reviewed_records": 0,
+    "training_approved_human_records": 0
+  },
+  "quality_policy": "Human source text is marked unreviewed; AI generated records are separately tagged and unreviewed. No records are marked dialect-verified. Human-source candidates are not used for SFT.",
+  "processing": {
+    "published_rows": 1000,
+    "arabic_script_rows_retained": 988,
+    "non_arabic_only_rows_omitted": 12,
+    "exact_duplicates_removed": 0,
+    "phone_like_sequences_redacted": 5
+  },
+  "files": {
+    "ai_vocab": "vocabulary/vocabulary_ai_generated.jsonl",
+    "ai_sent": "sentences/sentences_ai_generated.jsonl",
+    "ai_conv": "conversations/conversations_ai_generated.jsonl",
+    "ai_trans": "translation/fusha_to_iraqi_ai_generated.jsonl",
+    "ai_pref": "preference/preference_pairs_ai_generated.jsonl",
+    "ai_tests": "tests/naturalness_tests_ai_generated.jsonl"
+  },
+  "training_files": [
+    "training/sft_train.jsonl",
+    "training/validation.jsonl",
+    "training/test.jsonl"
+  ],
+  "target_gaps": {
+    "annotated_vocabulary_target": 10000,
+    "approved_sentences_target": 20000,
+    "conversations_target": 2000,
+    "parallel_translation_target": 10000,
+    "preference_pairs_target": 5000,
+    "tests_target": 5000
+  }
+}
