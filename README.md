@@ -1,16 +1,24 @@
-# Iraqi Arabic Agent Skill | مهارة اللهجة العراقية
+# Iraqi Arabic Agent Skill and Corpus | مهارة ومدونة اللهجة العراقية
 
 **Copyright © 2026 arixInc.**
 
 ## English
 
-A portable agent skill for writing, translating, editing, and reviewing Iraqi Arabic. It aims for natural phrasing, appropriate formality, and respect for regional variation.
+This repository contains a portable agent skill for writing, translating, editing, and reviewing Iraqi Arabic, plus the companion corpus project and its instructions.
 
-The skill lives at `.agents/skills/iraqi-arabic/`. The repository does **not** include corpus records or training files.
+### Contents
 
-### Install
+- Skill: `.agents/skills/iraqi-arabic/`
+- Skill download: `iraqi-arabic.skill`
+- Corpus files and instructions: `corpus/Iraqi-Arabic-Corpus/`
+- Iraqi Arabic prompt instructions: `corpus/Iraqi-Arabic-Corpus/SYSTEM_PROMPT.txt`
+- Original corpus archive: `corpus/Iraqi-Arabic-Corpus.zip`
 
-Download the repository ZIP from GitHub, or clone it, then copy the complete `iraqi-arabic` folder to the location used by your agent.
+The corpus is mixed-source and unfinished: it contains 988 unreviewed human-source candidates, 2,161 observed token forms, and 221 AI-generated draft records. No records have been reviewed by Iraqi native speakers. Treat all entries as candidates, not verified dialect examples or a benchmark.
+
+### Install the skill
+
+Download the repository ZIP, or clone the repository, then copy `.agents/skills/iraqi-arabic/` to the appropriate agent skill directory.
 
 **Claude Code** (global):
 
@@ -37,7 +45,7 @@ mkdir -p ~/.config/opencode/skills
 cp -R .agents/skills/iraqi-arabic ~/.config/opencode/skills/
 ```
 
-For project-level use, place it under `.agents/skills/` or `.opencode/skills/`. Invoke it by referring to `@iraqi-arabic`.
+For project-level use, place the folder under `.agents/skills/` or `.opencode/skills/`. Invoke it by referring to `@iraqi-arabic`.
 
 **Google Antigravity** (personal):
 
@@ -48,17 +56,25 @@ cp -R .agents/skills/iraqi-arabic ~/.gemini/config/skills/
 
 For a workspace, keep it under `.agents/skills/`. Invoke with `/iraqi-arabic`.
 
-Other agents that support the `SKILL.md` directory format can use the same folder; copy it to their documented skills directory.
+The included corpus has its own data card and attribution notes. The repository's MIT license applies to the skill and original project documentation only, not corpus records; do not assume the AI-generated records are openly licensed.
 
 ## بالعراقي
 
-هاي مهارة قابلة للنقل لكتابة وترجمة وتحرير ومراجعة اللهجة العراقية، وتركّز على التعبير الطبيعي ومستوى الرسمية المناسب ومراعاة اختلاف اللهجات حسب المنطقة.
+هذا المستودع بيه مهارة قابلة للنقل لكتابة وترجمة وتحرير ومراجعة اللهجة العراقية، وياها مشروع الـ corpus وتعليماته.
 
-مكان المهارة هو `.agents/skills/iraqi-arabic/`. المستودع **ما بيه نصوص corpus ولا ملفات تدريب**.
+### المحتويات
 
-### التثبيت
+- المهارة: `.agents/skills/iraqi-arabic/`
+- تحميل المهارة: `iraqi-arabic.skill`
+- ملفات الـ corpus والتعليمات: `corpus/Iraqi-Arabic-Corpus/`
+- تعليمات اللهجة العراقية: `corpus/Iraqi-Arabic-Corpus/SYSTEM_PROMPT.txt`
+- أرشيف الـ corpus الأصلي: `corpus/Iraqi-Arabic-Corpus.zip`
 
-نزّل المستودع ZIP من GitHub أو استنسخه، وبعدها انسخ مجلد `iraqi-arabic` كامل لمكان المهارات الخاص بالوكيل.
+الـ corpus بعده غير مكتمل ومختلط المصادر: بيه 988 نص مرشح غير مدقق من مصدر بشري، و2,161 صيغة مفردة مرصودة، و221 سجل مسودة مولّد بالذكاء الاصطناعي. ماكو أي سجل مراجع من متحدث عراقي. اعتبرها كلها مواد مرشحة، مو أمثلة لهجية مؤكدة ولا benchmark مدقق.
+
+### تثبيت المهارة
+
+نزّل ZIP مال المستودع أو استنسخه، وبعدها انسخ `.agents/skills/iraqi-arabic/` إلى مسار المهارات المناسب للوكيل.
 
 **Claude Code** (للمستخدم كله):
 
@@ -85,7 +101,7 @@ mkdir -p ~/.config/opencode/skills
 cp -R .agents/skills/iraqi-arabic ~/.config/opencode/skills/
 ```
 
-للتثبيت داخل مشروع، حطها ضمن `.agents/skills/` أو `.opencode/skills/`. تگدر تستدعيها بذكر `@iraqi-arabic`.
+للتثبيت داخل مشروع، حطها ضمن `.agents/skills/` أو `.opencode/skills/`، واستدعها بذكر `@iraqi-arabic`.
 
 **Google Antigravity** (تثبيت شخصي):
 
@@ -94,6 +110,6 @@ mkdir -p ~/.gemini/config/skills
 cp -R .agents/skills/iraqi-arabic ~/.gemini/config/skills/
 ```
 
-أما داخل مساحة عمل، خليها ضمن `.agents/skills/`. استدعها بـ `/iraqi-arabic`.
+أما داخل مساحة عمل، خليها ضمن `.agents/skills/` واستدعها بـ `/iraqi-arabic`.
 
-أي وكيل يدعم مجلدات `SKILL.md` يگدر يستخدم نفس المجلد؛ انسخه إلى مسار المهارات الموثق عنده.
+ملفات الـ corpus بيها بطاقة بيانات وملاحظات إسناد خاصة بيها. ترخيص MIT بالمستودع يخص المهارة والوثائق الأصلية فقط، وما يشمل سجلات corpus؛ ولا تعتبر سجلات الذكاء الاصطناعي مرخصة مفتوحاً.

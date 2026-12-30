@@ -1,0 +1,9 @@
+{
+  "human_source_limits": {
+    "conversations": "No licensed multi-turn human source was available; current conversations are AI drafts.",
+    "parallel_translations": "No human-authored parallel pairs were available; current pairs are AI drafts.",
+    "preference": "No human preference judgments were available; current pairs are AI drafts.",
+    "tests": "No native-speaker validated test set is available; current tests are AI drafts."
+  },
+  "human_review_required": true
+}

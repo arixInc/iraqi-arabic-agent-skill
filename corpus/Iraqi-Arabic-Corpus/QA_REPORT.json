@@ -1,0 +1,59 @@
+{
+  "jsonl_files": {
+    "sentences/sentences.jsonl": {
+      "records": 988,
+      "bytes": 802028
+    },
+    "sentences/sentences_ai_generated.jsonl": {
+      "records": 63,
+      "bytes": 30231
+    },
+    "vocabulary/vocabulary.jsonl": {
+      "records": 2161,
+      "bytes": 1657677
+    },
+    "vocabulary/vocabulary_ai_generated.jsonl": {
+      "records": 35,
+      "bytes": 25242
+    },
+    "training/sft_train.jsonl": {
+      "records": 102,
+      "bytes": 52295
+    },
+    "training/validation.jsonl": {
+      "records": 12,
+      "bytes": 6051
+    },
+    "training/test.jsonl": {
+      "records": 12,
+      "bytes": 6440
+    },
+    "conversations/conversations_ai_generated.jsonl": {
+      "records": 12,
+      "bytes": 14770
+    },
+    "translation/fusha_to_iraqi_ai_generated.jsonl": {
+      "records": 51,
+      "bytes": 31675
+    },
+    "preference/preference_pairs_ai_generated.jsonl": {
+      "records": 40,
+      "bytes": 27666
+    },
+    "tests/naturalness_tests_ai_generated.jsonl": {
+      "records": 20,
+      "bytes": 14877
+    }
+  },
+  "total_jsonl_records": 3496,
+  "duplicate_checks": {
+    "ai_sent_duplicates_removed": 0,
+    "ai_vocab_duplicates_removed": 0,
+    "ai_trans_duplicates_removed": 0,
+    "ai_pref_duplicates_removed": 0,
+    "ai_tests_duplicates_removed": 0
+  },
+  "test_answer_indices_valid": true,
+  "conversation_turns_valid": true,
+  "human_records_used_in_sft": false
+}

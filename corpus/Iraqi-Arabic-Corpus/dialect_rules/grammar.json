@@ -1,0 +1,26 @@
+{
+  "status": "editorial_constraints_only",
+  "evidence_source": "user-provided project brief",
+  "rules": [
+    {
+      "id": "GR-001",
+      "rule": "Check sentence structure, not only Iraqi keywords.",
+      "scope": "editorial"
+    },
+    {
+      "id": "GR-002",
+      "rule": "Do not generalize regional variants across Iraq.",
+      "scope": "editorial"
+    },
+    {
+      "id": "GR-003",
+      "rule": "Avoid literal translations and over-formal constructions in everyday speech.",
+      "scope": "editorial"
+    },
+    {
+      "id": "GR-004",
+      "rule": "The preference against connective إن in casual Iraqi conversation is a style preference, not a universal dialect law.",
+      "scope": "editorial"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "model": "gpt-6-luna",
+  "human_reviewed_rows": 0,
+  "categories": {
+    "vocabulary": {
+      "rows": 35,
+      "file": "vocabulary/vocabulary_ai_generated.jsonl"
+    },
+    "sentences": {
+      "rows": 63,
+      "file": "sentences/sentences_ai_generated.jsonl"
+    },
+    "conversations": {
+      "rows": 12,
+      "file": "conversations/conversations_ai_generated.jsonl"
+    },
+    "translation": {
+      "rows": 51,
+      "file": "translation/fusha_to_iraqi_ai_generated.jsonl"
+    },
+    "preference": {
+      "rows": 40,
+      "file": "preference/preference_pairs_ai_generated.jsonl"
+    },
+    "tests": {
+      "rows": 20,
+      "file": "tests/naturalness_tests_ai_generated.jsonl"
+    }
+  },
+  "exact_duplicates_removed": {
+    "ai_sent_duplicates_removed": 0,
+    "ai_vocab_duplicates_removed": 0,
+    "ai_trans_duplicates_removed": 0,
+    "ai_pref_duplicates_removed": 0,
+    "ai_tests_duplicates_removed": 0
+  },
+  "notes": [
+    "All AI-generated records are marked origin=ai_generated and native_review_status=not_reviewed.",
+    "No AI-generated output is represented as human-authored or human-verified."
+  ]
+}
